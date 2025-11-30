@@ -1,5 +1,5 @@
 # 🚀 Hi, I’m Jianchao Xu — Top Rated Frontend / Full-Stack Developer  
-![Upwork Top Rated](https://img.shields.io/badge/Upwork-Top%2010%25-brightgreen) ![Projects](https://img.shields.io/badge/Projects-50+-blue) ![Clients](https://img.shields.io/badge/Clients-30%2B-orange)
+![Upwork Top Rated](https://img.shields.io/badge/Upwork-Top%2010%25-brightgreen)
 
 I help clients turn ideas into **real, functioning products** — web apps, mobile apps, Chrome extensions, or mini-programs.  
 With experience at major internet companies, I bring **technical expertise, clear communication, and reliable delivery**.  
