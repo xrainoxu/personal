@@ -2,6 +2,7 @@
 ![Upwork Top Rated](https://img.shields.io/badge/Upwork-Top%2010%25-brightgreen)
 
 I help clients turn ideas into **real, functioning products** — web apps, mobile apps, Chrome extensions, or mini-programs.  
+
 With experience at major internet companies, I bring **technical expertise, clear communication, and reliable delivery**.  
 All clients on Upwork have left **positive feedback**.
 
@@ -29,7 +30,7 @@ Clients hire me to:
 | Area | Skills |
 |------|--------|
 | **Frontend** | React.js, Next.js, Redux, Tailwind CSS, Ant Design |
-| **Mobile** | React Native |
+| **Mobile** | React Native, Capacitor, SwiftUI, Objectiv-C |
 | **Chrome Extensions** | MV3, automation, storage, API integration |
 | **Mini Programs** | WeChat, Alipay, Official Accounts |
 | **Backend** | Node.js, Express.js, Koa.js, MySQL, MongoDB |
@@ -42,16 +43,16 @@ Clients hire me to:
 Choose what works best for your project.  
 **All options guarantee reliable delivery and clear communication.**
 
-### **1️⃣ Direct Collaboration (Individual Contract)**  
+### **1️⃣ Direct Collaboration**  
 - Ideal for smaller features or MVPs  
 - Full attention and fast response  
-- **Upwork Profile:** [View on Upwork](https://www.upwork.com/freelancers/jianchao) *(Upwork account required)*
+- **Upwork Profile:** [View on Upwork](https://www.upwork.com/freelancers/jianchao) *(You must be an Upwork user to view the profile.)*
 
 ### **2️⃣ Agency Collaboration (Recommended for Larger Projects)**  
 - Access to another developer specialized in backend & mobile  
 - Scale up to **full-stack or larger projects**  
 - Smooth workflow for long-term development  
-- **Agency Profile:** [View on Upwork](https://www.upwork.com/agencies/1763149805193682944/) *(Upwork account required)*
+- **Agency Profile:** [View on Upwork](https://www.upwork.com/agencies/1763149805193682944/) 
 
 ### **3️⃣ Contact Me Directly**  
 - Email: xujianchao.cn[AT]gmail[DOT]com  
@@ -70,9 +71,3 @@ Choose what works best for your project.
 
 Goal: Make working with me **easy, predictable, and effective**.
 
----
-
-## 📊 GitHub Stats
-![Jianchao's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical&hide_title=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=radical)
